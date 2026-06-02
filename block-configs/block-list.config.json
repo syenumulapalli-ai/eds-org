@@ -1,0 +1,21 @@
+{
+  "components": [
+    "text",
+    "image",
+    "button",
+    "title",
+    "hero",
+    "cards",
+    "columns",
+    "fragment",
+    "heading",
+    "modal",
+    "content-text",
+    "responsive-image",
+    "table",
+    "accordion",
+    "feature",
+    "back-to-top",
+    "teaser"
+  ]
+}
